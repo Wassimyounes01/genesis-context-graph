@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Moved to `genesis-suite`.** Keep your current installation. For updates and new issues, use the maintained project. This repository preserves the previous version and its history.
+>
+> **[Open genesis-suite](../../../../genesis-suite/tree/codex/initial-release/modules/genesis-context-graph)** · [Download this component only](../../../../genesis-suite/releases/download/standalone-2026.12/genesis-context-graph.zip)
+
 ![Context Graph](docs/cover-v2.svg)
 
 # genesis-context-graph
@@ -53,8 +58,7 @@ The diagram follows this route from source proof to a candidate transfer. “Use
 ## Quickstart
 
 ```sh
-git clone https://github.com/Wassimyounes01/genesis-context-graph.git
-cd genesis-context-graph
+# Open a terminal inside the extracted project folder.
 npm test
 npm run demo
 ```
@@ -110,8 +114,8 @@ The tests cover fresh approved matching, stale-source exclusion, approval valida
 
 ## Related components
 
-- [genesis-task-ledger](https://github.com/Wassimyounes01/genesis-task-ledger) records criterion-bound checks and artifact proofs.
-- [genesis-plan-graph](https://github.com/Wassimyounes01/genesis-plan-graph) schedules dependency-ready work with declared ownership.
-- [genesis-task-adaptation](https://github.com/Wassimyounes01/genesis-task-adaptation) records source-backed changes and rechecks.
-- [genesis-worker-router](https://github.com/Wassimyounes01/genesis-worker-router) routes injected providers under bounded limits.
-- [genesis-suite](https://github.com/Wassimyounes01/genesis-suite) integrates the public modules.
+- **genesis-task-ledger** records criterion-bound checks and artifact proofs.
+- **genesis-plan-graph** schedules dependency-ready work with declared ownership.
+- **genesis-task-adaptation** records source-backed changes and rechecks.
+- **genesis-worker-router** routes injected providers under bounded limits.
+- **genesis-suite** integrates the public modules.
