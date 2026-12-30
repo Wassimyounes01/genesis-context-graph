@@ -4,11 +4,30 @@
 
 ![MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![Node](https://img.shields.io/badge/node-%3E%3D20-green.svg)
 
-`genesis-context-graph` makes reusable context inspectable. You register a bounded source card with a SHA256 artifact, attributes, applicability, contraindications, and optional evaluation evidence. Queries match terms only while source evidence is current; an explicit approval receipt can be required for the returned candidate, and every transfer remains a candidate until the target validates it.
+Turn a useful lesson from an earlier project into a **searchable note linked to its source**. When the source changes, the old note stops appearing as a current recommendation.
 
 **Visible source provenance.** **Freshness-aware matching.** **Approval-aware candidates.**
 
 [Use cases](#use-cases) · [How it works](#how-it-works) · [Quickstart](#quickstart) · [API](#api) · [Comparison](#comparison) · [Limitations](#limitations) · [Related components](#related-components)
+
+## Does a rule from the last project apply here?
+
+The demo saves a rule about requiring a passing check, then searches for `bounded evidence`. It finds one note with approval for the original use. Its transfer status is still `candidate-unverified` because nobody has tested the rule on the new task.
+
+- **Reuse a checklist** — Tag a review technique by topic and record where it applies. Find that specific technique when preparing the next review.
+- **Catch an outdated rule** — Link a note to the exact source file that justified it. If the file changes, revisit the rule before sharing it with another team.
+
+> [!TIP]
+> Run `node examples/demo.cjs`. Compare `userApproved` and `transferStatus` in the result, then inspect the [source and approval example](examples/demo.cjs).
+
+Your team chooses and labels the lessons. Search matches terms, and each new application still needs a check of its own.
+
+<details>
+<summary><strong>Technical overview</strong></summary>
+
+`genesis-context-graph` makes reusable context inspectable. You register a bounded source card with a SHA256 artifact, attributes, applicability, contraindications, and optional evaluation evidence. Queries match terms only while source evidence is current; an explicit approval receipt can be required for the returned candidate, and every transfer remains a candidate until the target validates it.
+
+</details>
 
 ## Use cases
 
